@@ -6,7 +6,7 @@ and troubleshoot basic network connectivity.
 
 ### Specs
 - Operating System: Windows 11
-- Tools: Task Manager, Command Prompt
+- Tools: Task Manager, Command Prompt, Powershell
 
 ## Tasks Completed
 
