@@ -1,6 +1,6 @@
 # My IT Portfolio 
 
-Hello and Welcome to my portfolio. I am learning IT and Networking to help establish my skills to form a successful career.
+Hello and Welcome. I am currently learning IT and Networking in order to help establish my skills needed for my career path.
 
 I'm using this repository to keep track of what I'm learning, practice different IT and networking skills, while document the labs and projects I complete along the way.
 
@@ -22,4 +22,4 @@ I'm using this repository to keep track of what I'm learning, practice different
 
 ### My Goal
 
-My goal is to gain real-world experience and eventually work my way up to becoming an established IT Professional.
+My goal is to gain real-world experience, increasing my knowledge and understanding required to work my way up and becoming an established IT Professional.
