@@ -62,7 +62,6 @@ local Windows accounts and their permissions.
 Learned how Windows handles administrator
 approval when a standard user attempts
 to perform a protected action.
-<img width="1922" height="1184" alt="Screenshot 2026-12-24 124140" src="https://github.com/user-attachments/assets/32dce1d5-1ccd-42b5-b4a2-284381e1224d" />
 
 ### Permission Troubleshooting
 - Reviewed what happens when LabUser attempts
@@ -72,3 +71,6 @@ to perform a protected action.
 - Learned how an authorized administrator
   can approve a task without making LabUser
   a permanent administrator.
+  <img width="1922" height="1184" alt="Screenshot 2026-12-24 124140" src="https://github.com/user-attachments/assets/65a175de-4441-4c8c-9770-bf1371042932" />
+
+
