@@ -51,13 +51,11 @@ Practiced using Command Prompt to inspect
 local Windows accounts and their permissions.
 
 ### Command Practice
-- `whoami` - Checked which account was signed in.
-- `net user` - Listed the local Windows accounts.
-- `net user LabUser` - Viewed account information
-  and group memberships.
-- `whoami /groups` - Checked the security groups
-  assigned to the current sign-in session.
-
+- Used `whoami` to identify the currently signed-in user.
+- Used `net user` to list all local Windows accounts.
+- Used `net user LabUser` to inspect LabUser's account information and group memberships.
+- Used `whoami /groups` to inspect the current user's security group memberships.
+  
 ### 5. Administrator Permissions
 Learned how Windows handles administrator
 approval when a standard user attempts
@@ -68,7 +66,7 @@ to perform a protected action.
   an action that requires administrator access.
 - Checked how User Account Control (UAC)
   requests administrator approval.
-- Learned how an authorized administrator
+- Checked how an authorized administrator
   can approve a task without making LabUser
   a permanent administrator.
   <img width="1922" height="1184" alt="Screenshot 2026-12-24 124140" src="https://github.com/user-attachments/assets/65a175de-4441-4c8c-9770-bf1371042932" />
