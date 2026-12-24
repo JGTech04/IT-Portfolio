@@ -31,14 +31,14 @@ Reviewed disk activity and storage performance.
 ### Disk Troubleshooting
 - Checked disk active time.
 - Investigated processes using disk resources.
-- Checking physical disk health by using command "Get-PhysicalDisk" in Powershell.
+- Checking physical disk health by using command `"Get-PhysicalDisk"` in Powershell.
 <img width="1619" height="795" alt="Screenshot 2026-12-23 140007" src="https://github.com/user-attachments/assets/31a7516b-0abf-4a66-a3fb-2138be4452a8" />
 
 ### 4. Network Configuration
 Used multiple commands to inspect connection information.
 ### Network Troubleshooting
-- Used command: <mark>"ipconfig /all"</mark> to inspect network IP/APIPA addresses.
-- Used command <mark>"ipconfig /release"</mark> and <mark>"ipconfig /renew"</mark> to remove then request a new HDCP IPv4 lease.
-- Used multiple <mark>"ping"</mark> commands in order to test reachability of the network and measure its latency.
-- Used command <mark>"nslookup"</mark> and <mark>"ipconfig /flushdns"</mark> to investigate DNS then resetting the device's cache if necessary.
+- Used command:`"ipconfig /all"` to inspect network IP/APIPA addresses.
+- Used command `"ipconfig /release"` and `"ipconfig /renew"` to remove then request a new HDCP IPv4 lease.
+- Used multiple `"ping"` commands in order to test reachability of the network and measure its latency.
+- Used command `"nslookup"` and `"ipconfig /flushdns"` to investigate DNS then resetting the device's cache if necessary.
 <img width="1619" height="795" alt="Screenshot 2026-12-23 140014" src="https://github.com/user-attachments/assets/0e31db3e-12ca-4658-9181-404286ee1d0a" />
