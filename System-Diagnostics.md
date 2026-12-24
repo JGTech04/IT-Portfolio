@@ -4,7 +4,7 @@
 Learn how to inspect Windows system performance
 and troubleshoot basic network connectivity.
 
-### Specs
+### Environment
 - Operating System: Windows 11
 - Tools: Task Manager, Command Prompt, Powershell
 
