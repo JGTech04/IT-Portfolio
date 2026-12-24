@@ -1,13 +1,12 @@
 # Project 002 - Windows User Account Management
 
-## Objective
+### Objective
 Learn how to create and manage local Windows
-accounts and troubleshoot basic account problems.
+accounts to troubleshoot basic account problems.
 
-## Environment
+### Specs
 - Operating System: Windows 11
-- Tools: Windows Settings, Command Prompt
-- Lab Type: Personal Home Lab
+- Tools: Windows Settings, Command Prompt, Powershell
 
 ## Tasks Completed
 
