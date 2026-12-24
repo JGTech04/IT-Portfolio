@@ -6,52 +6,69 @@ manage permissions, and troubleshoot account problems.
 
 ### Environment
 - Operating System: Windows 11
-- Virtual Machine: Hyper-V
-- Tools: Local Users and Groups, Command Prompt
+- Virtual Machine: Microsoft Hyper-V
+- Tools: Local Users and Groups, Command Prompt, Powershell
 
 ## Tasks Completed
 
 ### 1. Virtual Machine Setup
-Created a Windows 11 virtual machine using Hyper-V.
+Created a Windows 11 virtual machine using
+Microsoft Hyper-V to practice IT support tasks
+in a separate environment.
 
 ### Virtual Machine Configuration
 - Created a Generation 2 virtual machine.
-- Set memory to 4 GB.
-- Created a 64 GB virtual hard drive.
-- Created an isolated private network.
-- Installed Windows 11 in the virtual machine.
+- Assigned 4 GB of startup memory and set a 64 GB virtual hard drive.
+- Created a private virtual switch.
+- Installed Windows 11 and completed the initial setup.
 
 ### 2. User Account Creation
-Created a local Windows account named LabUser.
+Created two local Windows accounts to practice
+managing different types of users.
 
 ### Account Management
-- Used `lusrmgr.msc` to create a new user.
-- Checked account information and settings.
+- Created LabAdmin as the administrator account to give permissions.
+- Created LabUser as the standard user account.
+- Opened Local Users and Groups using `lusrmgr.msc`.
+- Used the Users folder to create and manage accounts.
+- Reviewed each account's properties and settings.
 
 ### 3. Account Permissions
-Learned the difference between standard users
-and administrator accounts.
+Compared administrator and standard user
+permissions to understand what each account
+can do in Windows.
 
 ### Permission Troubleshooting
-- Used `net user LabUser` to check account details.
-- Used `whoami /groups` to check group membership.
-- Confirmed LabUser had standard user permissions.
+- Used `net user LabAdmin` to inspect the admin account.
+- Used `net user LabUser` to inspect the standard account.
+- Used `whoami /groups` to view security group membership.
+- Learned how to recognize administrator membership
+  and deny-only group entries.
+<img width="1922" height="1184" alt="Screenshot 2026-12-24 121614" src="https://github.com/user-attachments/assets/74b1eece-c95d-4dfe-b821-161889379ca7" />
 
 ### 4. Account Commands
-Used Command Prompt to inspect Windows accounts.
+Practiced using Command Prompt to inspect
+local Windows accounts and their permissions.
 
 ### Command Practice
-- `whoami` to check the current user.
-- `net user` to list local accounts.
-- `net user LabUser` to check account information.
-- `whoami /groups` to check user permissions.
+- `whoami` - Checked which account was signed in.
+- `net user` - Listed the local Windows accounts.
+- `net user LabUser` - Viewed account information
+  and group memberships.
+- `whoami /groups` - Checked the security groups
+  assigned to the current sign-in session.
 
 ### 5. Administrator Permissions
-Learned how Windows handles administrator access.
+Learned how Windows handles administrator
+approval when a standard user attempts
+to perform a protected action.
+<img width="1922" height="1184" alt="Screenshot 2026-12-24 124140" src="https://github.com/user-attachments/assets/32dce1d5-1ccd-42b5-b4a2-284381e1224d" />
 
 ### Permission Troubleshooting
-- Tested what happens when a standard user
-  attempts a protected action.
-- Learned how Windows requests administrator approval.
-- Learned why standard users should not have
-  unnecessary administrator permissions.
+- Reviewed what happens when LabUser attempts
+  an action that requires administrator access.
+- Checked how User Account Control (UAC)
+  requests administrator approval.
+- Learned how an authorized administrator
+  can approve a task without making LabUser
+  a permanent administrator.
