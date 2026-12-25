@@ -1,0 +1,64 @@
+# Project 003 - Active Directory and Domain Management
+
+### Objective
+Learn how to set up and manage an Active Directory domain, create and manage employee accounts, configure security groups, and troubleshoot common domain-related problems.
+
+### Environment
+- Operating System: Windows Server 2025, Windows 11
+- Tools: Active Directory Users and Computers, Group Policy Management, Server Manager, PowerShell, Command Prompt, Hyper-V
+- Domain: corp.example.com
+- Lab Type: Personal Virtual Lab
+
+## Tasks Completed
+
+### 1. Windows Server and Domain Setup
+- Created a Windows Server 2025 virtual machine using Hyper-V.
+- Configured the server name as DC01 and assigned a static IP address.
+- Installed Active Directory Domain Services.
+- Promoted the server to a domain controller.
+- Created a new Active Directory domain named corp.example.com.
+- Created Organizational Units to organize employees, computers, and security groups.
+
+### 2. Active Directory User Management
+- Created two domain employee accounts: Alex Morgan and Jamie Lee.
+- Configured account settings and temporary passwords.
+- Verified account status and domain information.
+- Practiced enabling and disabling user accounts.
+- Tested domain account sign-in from a Windows 11 client.
+
+### 3. Security Groups and Permissions
+- Created a security group named HR-Employees.
+- Added employee accounts to the security group.
+- Practiced managing group membership and verifying access.
+- Created a shared folder named HR-Shared.
+- Configured sharing and NTFS permissions to control folder access.
+- Tested read and write access from a domain-joined computer.
+
+### 4. Domain Joining and Authentication
+- Configured a Windows 11 virtual machine to communicate with the domain controller.
+- Configured DNS to use the domain controller.
+- Joined the Windows 11 computer to corp.example.com.
+- Signed in using a domain employee account.
+- Verified domain authentication using Command Prompt.
+
+### 5. Group Policy Management
+- Created a Group Policy Object named Employee-Restrictions.
+- Configured a policy to restrict access to Control Panel and Windows Settings.
+- Applied the policy to the Employees Organizational Unit.
+- Used gpupdate /force to refresh Group Policy.
+- Used gpresult /r and HTML reports to verify applied policies.
+- Practiced troubleshooting Group Policy application problems.
+
+### 6. Account and Password Security
+- Configured domain password requirements.
+- Set password length, complexity, and password history requirements.
+- Configured account lockout settings.
+- Practiced troubleshooting disabled and locked accounts.
+- Used Active Directory tools to investigate and restore account access.
+
+### 7. Network and Domain Troubleshooting
+- Practiced checking network connectivity between the Windows 11 client and domain controller.
+- Used ping and nslookup to troubleshoot connectivity and DNS.
+- Used PowerShell to inspect Active Directory users, account status, and group membership.
+- Used Command Prompt commands such as whoami, gpresult, gpupdate, and net accounts.
+- Completed a troubleshooting exercise involving domain authentication, Group Policy, security group membership, and shared folder access.
