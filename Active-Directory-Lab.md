@@ -97,13 +97,13 @@ Practiced managing domain passwords and troubleshooting common account problems.
 - Used command `net accounts /domain` to inspect domain password and account policies.
 
 ### 9. Shared Folder and Permission Management
-Created shared folders and practiced controlling access for different domain users.
+Created shared folders and practiced controlling access for different domain users uisng network.
 
-- Created shared folders.
+- Created shared folders that can be seen and edited by certain individuals in the same group.
 - Configured folder sharing permissions.
 - Practiced managing NTFS permissions.
 - Assigned folder access through security groups.
-- Tested access using different domain accounts.
+- Tested access using different domain accounts on the network.
 - Used `icacls` to inspect and manage NTFS permissions.
   <img width="1922" height="1184" alt="Screenshot 2026-12-25 152439" src="https://github.com/user-attachments/assets/298f03a0-a787-4056-911f-8b99a60f2b3b" />
 
