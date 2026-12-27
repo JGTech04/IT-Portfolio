@@ -49,17 +49,18 @@ Created Organizational Units (OUs) to organize domain users, computers, and secu
 - Practiced organizing domain objects into the appropriate OUs.
   <img width="1922" height="1184" alt="Screenshot 2026-12-25 135506" src="https://github.com/user-attachments/assets/d190912c-5c35-40ff-99ba-10446330e63e" />
 
-### 3. Organizational Unit Management
+### 4. Domain User Account Management
 
-Created Organizational Units (OUs) to organize domain users, computers, and security groups.
+Created and managed domain user accounts using Active Directory Users and Computers.
 
-### OU Management
+### User Account Management
 
-- Opened Active Directory Users and Computers.
-- Created an Employees OU.
-- Created a Computers OU.
-- Created a Security Groups OU.
-- Practiced organizing domain objects into the appropriate OUs.
+- Created test domain user accounts.
+- Modified user account information.
+- Practiced enabling and disabling accounts.
+- Reset domain user passwords.
+- Reviewed account properties and settings.
+- Verified user account status.
   <img width="1922" height="1184" alt="Screenshot 2026-12-25 140519" src="https://github.com/user-attachments/assets/17487c30-eb61-40b4-9891-3efa607f7c4e" />
 
 ### 5. Security Group Management
