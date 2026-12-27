@@ -47,16 +47,6 @@ Compared administrator and standard user permissions and practiced using Command
 - Used `whoami /groups` to view the current user's security group memberships.
 - Learned how to recognize administrator group membership and deny-only group entries.
   <img width="1922" height="1184" alt="Screenshot 2026-12-24 121614" src="https://github.com/user-attachments/assets/74b1eece-c95d-4dfe-b821-161889379ca7" />
-
-### 4. Administrator Permissions and UAC
-
-Learned how Windows handles administrator approval when a standard user attempts to perform a protected action.
-
-### Permission Troubleshooting
-
-- Reviewed what happens when LabUser attempts an action requiring administrator access.
-- Examined how User Account Control (UAC) requests administrator approval.
-- Learned how an authorized administrator can approve a task without making LabUser a permanent administrator.
   
 ### 4. Administrator Permissions and UAC
 
