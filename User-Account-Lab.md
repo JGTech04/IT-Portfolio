@@ -9,7 +9,6 @@ Learn how to create Windows user accounts, manage permissions, and troubleshoot 
 - Operating System: Windows 11
 - Virtual Machine: Microsoft Hyper-V
 - Tools: Local Users and Groups, Command Prompt, PowerShell
-## Tasks Completed
 
 ## Tasks Completed
 
