@@ -1,25 +1,19 @@
-# My IT Portfolio 
+# My IT Portfolio
 
-Hello and Welcome. I am currently learning IT and Networking in order to help establish my skills needed for my career path.
+Hello and welcome! I am currently developing my skills in IT and networking while working toward a career in IT support.
 
-I'm using this repository to keep track of what I'm learning, practice different IT and networking skills, while document the labs and projects I complete along the way.
+This repository documents my learning journey, including hands-on labs, projects, and the technical skills I develop along the way.
 
 ### What I'm Learning
 
 - Windows troubleshooting
-
-- Computer hardware
-
-- Basic networking
-
+- Computer hardware and operating systems
+- Basic networking and connectivity troubleshooting
 - PowerShell and Command Prompt
-
-- User account management
-
-- Active Directory
-
-- Help Desk support
+- Windows user account management
+- Active Directory and Group Policy
+- Help Desk support and troubleshooting
 
 ### My Goal
 
-My goal is to gain real-world experience, increasing my knowledge and understanding required to work my way up and becoming an established IT Professional.
+My goal is to build practical IT experience, continue expanding my technical knowledge, and develop the skills needed to become a successful IT professional.
