@@ -156,5 +156,4 @@ Practiced using Windows tools and network commands to investigate common domain-
 - Reviewed DNS configuration and domain records.
 - Practiced identifying potential DNS, authentication, and Group Policy issues.
 - Used Group Policy reports to review applied domain policies.
-- Used `ping DC01` to test network connectivity to the domain controller.
 - Used `nslookup corp.example.com` to test DNS resolution.
