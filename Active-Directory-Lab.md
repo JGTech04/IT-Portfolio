@@ -151,7 +151,6 @@ Practiced using Windows tools and network commands to investigate common domain-
 ### Network and DNS Troubleshooting
 
 - Checked connectivity between the Windows 11 client and the domain controller.
-- Used `ping` to test network connectivity to DC01 and its IP address.
 - Used `Resolve-DnsName` to investigate DNS resolution.
 - Reviewed DNS configuration and domain records.
 - Practiced identifying potential DNS, authentication, and Group Policy issues.
