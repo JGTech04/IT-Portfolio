@@ -16,4 +16,4 @@ This repository documents my learning journey, including hands-on labs, projects
 
 ### My Goal
 
-My goal is to update and document my process to help build practical IT experience, continue expanding my technical knowledge, and develop the skills needed to become a successful IT professional.
+My goal is to continue documenting my progress, build practical IT experience, expand my technical knowledge, and develop the skills needed to become a successful IT professional.
